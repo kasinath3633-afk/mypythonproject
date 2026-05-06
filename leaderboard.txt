@@ -1,0 +1,12 @@
+{
+    "1": {
+        "name": "kasi",
+        "time": 10,
+        "moves": 2
+    },
+    "2": {
+        "name": "kasi",
+        "time": 60,
+        "moves": 19
+    }
+}
